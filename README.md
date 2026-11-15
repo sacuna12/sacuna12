@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Susan 👋
 
-<!--
-**sacuna12/sacuna12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Systems Engineering student at Universidad de la Costa (CUC), Barranquilla.
 
-Here are some ideas to get you started:
+- 💻 Passionate about technology and programming
+- 🔐 Interested in cybersecurity
+- 🎬 Movie lover in my free time
+- 🌱 Currently learning Next.js, React and AWS
+- 🛠️ Tools: JavaScript/TypeScript, Git, Tailwind CSS
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+- [ReservaBaq](https://github.com/ClayTore/reservabaq-saas): SaaS to discover and book restaurants in Barranquilla (Next.js + AWS). I built the restaurant detail page, the reservation form, "My reservations", the restaurant panel and the project docs.
+
+## Contact
+
+- GitHub: [@sacuna12](https://github.com/sacuna12)
