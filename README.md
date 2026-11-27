@@ -1,6 +1,7 @@
 # Hi, I'm Susan 👋
 
 Systems Engineering student at Universidad de la Costa (CUC), Barranquilla.
+🎓 5th semester
 
 - 💻 Passionate about technology and programming
 - 🔐 Interested in cybersecurity
